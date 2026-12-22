@@ -59,7 +59,7 @@ Leave the CUE file as-is, provided the filename of the disc image hasn't been ch
 
 ## Release Changelog
 
-- **Version 1.0 (2027-12-22)**
+- **Version 1.0 (2026-12-22)**
   - Initial release.
 
 ## Reporting Bugs and Typos
